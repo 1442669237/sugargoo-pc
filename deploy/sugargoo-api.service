@@ -1,0 +1,15 @@
+[Unit]
+Description=Sugargoo PC mock API
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/sugargoo-pc
+Environment=API_PORT=3001
+ExecStart=/opt/node-v22.18.0-linux-x64/bin/node /opt/sugargoo-pc/server/index.js
+Restart=on-failure
+RestartSec=3
+User=nginx
+
+[Install]
+WantedBy=multi-user.target

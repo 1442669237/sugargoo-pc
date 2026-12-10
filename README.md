@@ -4,6 +4,8 @@ Vue 3 + Vite + Vue Router + Pinia + Tailwind CSS v4，使用 JavaScript 开发�
 
 首页根据 Figma `Zo02OJe1HqK8j0UACkVbuR` 的 `3:4440` 节点实现，桌面设计尺寸为 1440 × 5481。首页展示数据由本地 Node.js API 读取 JSON 文件返回，不需要数据库。
 
+部署到阿里云 ECS、更新线上版本和回退，请看 [ECS 部署操作手册](deploy/README.md)。
+
 ## 启动
 
 ```bash
