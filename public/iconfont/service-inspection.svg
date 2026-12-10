@@ -1,0 +1,20 @@
+<svg viewBox="0 0 30 30" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="30.000000" height="30.000000" fill="none" customFrame="url(#clipPath_14)">
+	<defs>
+		<clipPath id="clipPath_14">
+			<rect width="30.000000" height="30.000000" x="0.000000" y="0.000000" rx="15.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<clipPath id="clipPath_15">
+			<rect width="18.000000" height="18.000000" x="6.000000" y="6.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+	</defs>
+	<rect id="检查服务（已选）" width="30.000000" height="30.000000" x="0.000000" y="0.000000" rx="15.000000" fill="rgb(255,255,255)" />
+	<g id="inspect · SVG" clip-path="url(#clipPath_15)" customFrame="url(#clipPath_15)">
+		<rect id="inspect · SVG" width="18.000000" height="18.000000" x="6.000000" y="6.000000" />
+		<g id="组合 132">
+			<path id="矢量 413" d="M15 7.5L9 9.75L9 15C9 18.75 15 21.75 15 21.75C15 21.75 17.25 20.625 18.75 18.75" fill-rule="nonzero" stroke="rgb(0,159,152)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.312500" />
+			<circle id="椭圆 279" cx="15.75" cy="14.25" r="3" stroke="rgb(0,159,152)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.312500" />
+			<path id="矢量 414" d="M18 16.5L21.75 20.25" stroke="rgb(0,159,152)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.312500" />
+		</g>
+	</g>
+	<rect id="检查服务（已选）" width="29.000000" height="29.000000" x="0.500000" y="0.500000" rx="14.500000" stroke="rgb(0,168,165)" stroke-width="1.000000" />
+</svg>

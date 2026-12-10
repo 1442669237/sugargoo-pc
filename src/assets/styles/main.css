@@ -122,6 +122,8 @@ ol {
   outline: 2px solid var(--color-primary);
   outline-offset: 4px;
 }
+input:focus,
+select:focus,
 #main-content:focus {
   outline: none;
 }
@@ -234,4 +236,11 @@ section[id] {
   .wemimi-container {
     width: calc(100% - 32px);
   }
+}
+
+.local-icon {
+  display: inline-block;
+  flex: none;
+  vertical-align: middle;
+  pointer-events: none;
 }

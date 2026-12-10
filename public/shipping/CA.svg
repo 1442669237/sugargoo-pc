@@ -1,0 +1,31 @@
+<svg viewBox="0 0 310 140" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.000000" height="140.000000" fill="none" clip-path="url(#clipPath_16)" customFrame="url(#clipPath_16)">
+	<defs>
+		<clipPath id="clipPath_16">
+			<rect width="310.000000" height="140.000000" x="0.000000" y="0.000000" rx="8.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<clipPath id="clipPath_17">
+			<rect width="229.999985" height="129.636368" x="40.000000" y="13.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<clipPath id="clipPath_18">
+			<rect width="38.000000" height="38.000000" x="136.000000" y="29.000000" rx="19.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<clipPath id="clipPath_19">
+			<rect width="38.000000" height="38.000000" x="136.000000" y="29.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+	</defs>
+	<rect id="国家封面" width="310.000000" height="140.000000" x="0.000000" y="0.000000" rx="8.000000" fill="rgb(167,16,36)" />
+	<g id="国家轮廓 · 矢量示意" clip-path="url(#clipPath_17)" customFrame="url(#clipPath_17)">
+		<rect id="国家轮廓 · 矢量示意" width="229.999985" height="129.636368" x="40.000000" y="13.000000" />
+		<path id="矢量 797" d="M50.4547 63.1819L71.3638 48.5455L88.091 52.7273L100.636 36L119.455 48.5455L136.182 23.4546L161.273 33.9091L169.636 59L198.909 40.1819L221.909 50.6364L232.364 75.7273L253.273 86.1819L238.636 109.182L213.546 123.818L194.727 113.364L178 128L152.909 115.455L136.182 121.727L109 107.091L92.2729 115.455L71.3638 96.6364L48.3638 90.3637L50.4547 63.1819Z" opacity="0.800000012" fill="rgb(228,68,78)" fill-rule="nonzero" />
+	</g>
+	<g id="国旗" clip-path="url(#clipPath_18)" customFrame="url(#clipPath_18)">
+		<rect id="国旗" width="38.000000" height="38.000000" x="136.000000" y="29.000000" rx="19.000000" fill="rgb(255,255,255)" />
+		<g id="国旗 · SVG" clip-path="url(#clipPath_19)" customFrame="url(#clipPath_19)">
+			<rect id="国旗 · SVG" width="38.000000" height="38.000000" x="136.000000" y="29.000000" />
+			<rect id="矩形 230" width="38.000000" height="38.000000" x="136.000000" y="29.000000" fill="rgb(255,255,255)" />
+			<path id="矢量 798" d="M136 29L145.5 29L145.5 67L136 67L136 29ZM164.5 29L174 29L174 67L164.5 67L164.5 29Z" fill="rgb(231,43,53)" fill-rule="nonzero" />
+			<path id="矢量 799" d="M155 35.3335L157.375 42.4585L160.542 40.0835L159.75 46.4168L164.5 44.0418L162.917 48.7918L165.292 49.5835L158.167 55.1252L158.958 58.2918L155.792 57.5002L155.792 62.2502L154.208 62.2502L154.208 57.5002L151.042 58.2918L151.833 55.1252L144.708 49.5835L147.083 48.7918L145.5 44.0418L150.25 46.4168L149.458 40.0835L152.625 42.4585L155 35.3335Z" fill="rgb(231,43,53)" fill-rule="nonzero" />
+		</g>
+	</g>
+
+</svg>

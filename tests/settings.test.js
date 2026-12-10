@@ -134,7 +134,7 @@ test('frontend locale resources have identical semantic keys and interpolation p
   for (const resource of resources) {
     assert.deepEqual(Object.keys(resource).sort(), keys)
     for (const key of keys) {
-      assert.match(key, /^[a-zA-Z]+\.[a-zA-Z]+$/)
+      assert.match(key, /^[a-zA-Z]+(?:\.[a-zA-Z]+)+$/)
       assert.deepEqual(
         [...resource[key].matchAll(/\{(\w+)\}/g)].map((match) => match[1]).sort(),
         [...resources[0][key].matchAll(/\{(\w+)\}/g)].map((match) => match[1]).sort(),

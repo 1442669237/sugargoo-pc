@@ -1,0 +1,18 @@
+<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48.000000" height="48.000000" fill="none" customFrame="url(#clipPath_2)">
+	<defs>
+		<clipPath id="clipPath_2">
+			<rect width="48.000000" height="48.000000" x="0.000000" y="0.000000" rx="10.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<clipPath id="clipPath_3">
+			<rect width="24.000000" height="24.000000" x="12.000000" y="12.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+	</defs>
+	<rect id="我的消息 · Default" width="48.000000" height="48.000000" x="0.000000" y="0.000000" rx="10.000000" />
+	<g id="我的消息 · SVG" clip-path="url(#clipPath_3)" customFrame="url(#clipPath_3)">
+		<rect id="我的消息 · SVG" width="24.000000" height="24.000000" x="12.000000" y="12.000000" />
+		<g id="组合 220">
+			<path id="矢量 810" d="M32.5981 28.5C32.3348 28.9561 31.9561 29.3348 31.5 29.5981C31.0439 29.8614 30.5266 30 30 30L24 30L19 33L19 30L18 30C17.4734 30 16.9561 29.8614 16.5 29.5981C16.0439 29.3348 15.6652 28.9561 15.4019 28.5C15.1386 28.0439 15 27.5266 15 27L15 18C15 17.4734 15.1386 16.9561 15.4019 16.5C15.6652 16.0439 16.0439 15.6652 16.5 15.4019C16.9561 15.1386 17.4734 15 18 15L30 15C30.5266 15 31.0439 15.1386 31.5 15.4019C31.9561 15.6652 32.3348 16.0439 32.5981 16.5C32.8614 16.9561 33 17.4734 33 18L33 27C33 27.5266 32.8614 28.0439 32.5981 28.5Z" fill-rule="nonzero" stroke="rgb(59,75,90)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.750000" />
+			<path id="矢量 811" d="M19.5 22.5L19.51 22.5M24.01 22.5L24.02 22.5M28.52 22.5L28.53 22.5" stroke="rgb(59,75,90)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.600000" />
+		</g>
+	</g>
+</svg>

@@ -1,5 +1,5 @@
 <template>
-  <main id="main-content" class="home-page" tabindex="-1">
+  <main id="main-content" class="home-page" tabindex="-1" :style="homeBackgrounds">
     <section class="hero" aria-labelledby="hero-title">
       <img
         class="hero-background"
@@ -14,7 +14,7 @@
           {{ t('wemimi.hero.title') }} <span>{{ t('wemimi.hero.accent') }}</span>
         </h1>
         <p>{{ t('wemimi.hero.description') }}</p>
-        <ProductSearch id="search" @search="emit('search', $event)" />
+        <ProductSearch id="search" @search="(query, type) => emit('search', query, type)" />
       </div>
     </section>
 
@@ -47,7 +47,7 @@
         </div>
         <span class="shortcut-arrow" aria-hidden="true">➜</span>
       </button>
-      <button class="shortcut estimator" type="button" @click="estimator.open()">
+      <button class="shortcut estimator" type="button" @click="$router.push({ name: 'shipping-estimate' })">
         <img :src="wemimiImage('estimator.png')" width="100" height="108" alt="" />
         <div>
           <strong>{{ t('wemimi.shortcuts.estimate') }}</strong>
@@ -159,13 +159,9 @@
             <h2 id="transfer-title">{{ t('wemimi.transfer.title') }}</h2>
             <p>{{ t('wemimi.transfer.description') }}</p>
           </div>
-          <button
-            class="wemimi-button transfer-button"
-            type="button"
-            @click="emit('notice', t('wemimi.transfer.create'))"
-          >
+          <RouterLink class="wemimi-button transfer-button" :to="{ name: 'forwarding' }">
             {{ t('wemimi.transfer.create') }} <span aria-hidden="true">➜</span>
-          </button>
+          </RouterLink>
         </div>
         <ul class="transfer-benefits">
           <li v-for="benefit in benefits" :key="benefit">
@@ -180,22 +176,23 @@
         </ul>
       </div>
     </section>
-    <ShippingEstimate ref="estimator" />
   </main>
 </template>
 
 <script setup>
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
 import ProductSearch from '@/components/home/ProductSearch.vue'
-import ShippingEstimate from '@/components/home/ShippingEstimate.vue'
 import { getHome } from '@/api/home'
 import { t } from '@/i18n'
 import { useSettingsStore } from '@/stores/settings'
 import { wemimiImage } from '@/utils/assets'
 
 const emit = defineEmits(['notice', 'search'])
+const homeBackgrounds = {
+  '--home-swoosh-teal': `url("${wemimiImage('swoosh-teal.svg')}")`,
+  '--home-swoosh-yellow': `url("${wemimiImage('swoosh-yellow.svg')}")`,
+}
 const settings = useSettingsStore()
-const estimator = ref(null)
 const steps = ['order', 'warehouse', 'shipping', 'delivery']
 const benefits = ['safety', 'speed', 'care']
 const routes = ref([])

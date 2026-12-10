@@ -92,7 +92,8 @@ const groups = [
 
 <style scoped>
 .site-footer {
-  background: #fbfbfc;
+  /* background: #fbfbfc; */
+  background: white;
   color: #26313e;
 }
 .footer-content {

@@ -1,3 +1,9 @@
-export const image = (file) => `/images/figma-home/${file}`
+const OSS_BASE_URL = 'https://jianrongzaixian.oss-cn-hangzhou.aliyuncs.com'
 
-export const wemimiImage = (file) => `${import.meta.env.BASE_URL}images/wemimi-home/${file}`
+/** @param {string} file @param {string} directory */
+export const ossImage = (file, directory = 'wemimi-web/login') =>
+  `${OSS_BASE_URL}/${directory}/${file}`
+
+export const image = (file) => ossImage(file, 'wemimi-web/figma-home')
+
+export const wemimiImage = (file) => ossImage(file, 'wemimi-web/home')

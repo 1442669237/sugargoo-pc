@@ -76,6 +76,7 @@ scripts/dev.js        # 同时启动前端与 API
 | ---- | ---------------------------------------- | -------------------------------------- |
 | GET  | `/api/home`                              | 全部首页数据：商品、活动、服务、FAQ 等 |
 | GET  | `/api/products`                          | 商品列表，可传 `?category=clothing`    |
+| GET  | `/api/products/detail`                   | 读取项目根目录 `details.json` 的商品详情 |
 | POST | `/api/shipping/estimate`                 | mock 运费估算                          |
 | POST | `/api/system/sysConfigCurrency/queryNew` | 币种与汇率，接收 `{"front":1}`         |
 
@@ -91,7 +92,7 @@ scripts/dev.js        # 同时启动前端与 API
 
 ## 首页说明
 
-- 图片与 SVG 图标保存在 `public/images/figma-home/`，使用设计稿原始素材；SVG 保留固有尺寸。
+- 首页设计素材通过 `src/utils/assets.js` 从阿里云 OSS 加载，通用图标保存在 `public/iconfont/`。
 - Noto Sans SC 与 Inter 字体保存在 `public/fonts/`，无需运行时访问外部字体服务。字体采用 SIL Open Font License，许可文件同目录保存。
 - 支持商品分类筛选、收藏、商品展示弹窗、FAQ 展开、搜索入口和本地 mock 运费估算。
 - 登录、仓库、活动及社区等入口提供演示提示；页头、页脚支持切换语言和币种。
@@ -146,10 +147,14 @@ await post('/uploads', form)
 
 ### 前后端多语言职责
 
-本地服务独立读取 `Accept-Language`，支持带地区的语言标签和 `q` 权重；缺省或不支持的语言回退 `en-US`。响应携带 `Content-Language` 和 `Vary: Accept-Language`。服务端没有对 `src/`、Vue I18n 或前端语言资源的依赖，运行仅需要 `server/` 下的文件和 Node.js。
+本地服务独立读取 `Accept-Language`，支持带地区的语言标签和 `q` 权重；缺省或不支持的语言回退 `en-US`。响应携带 `Content-Language` 和 `Vary: Accept-Language`。服务端依赖 Node.js、`server/` 内的文件和项目根目录的 `details.json`。
 
 修改 `server/data/home/es-ES.json` 的商品名称后，刷新页面即可获得新内容，无需构建前端。各语言版本通过产品 ID、分类代码及内容 ID 对齐，不通过中文文案查找翻译。业务字段包含花括号、类似 `common.confirm` 的文本时，前端按原文展示，使用 Vue 文本插值转义 HTML。
 
 运费结果中的国家、商品类型、线路名称和服务端错误文案维护在 `server/data/locales.json`，以国家代码、商品类型代码和稳定错误代码索引。错误响应为 `{ code, message }`，前端保留服务端的 `message`；无服务端消息的 HTTP 错误、网络错误和超时使用前端本地化兜底。ID、代码、金额及请求参数不参与文本翻译。
 
 前端语言缺失时由 Vue I18n 回退英语。新增界面文案时应给三个语言文件添加同一个语义 key，并保持插值参数一致；测试检查资源一致性。接口测试用独立预期值验证三语数据，同时在不含前端目录的临时环境中验证服务可独立运行及业务数据修改即时生效。
+
+### 登录和注册 Tab 浏览器回归测试
+
+保持 `npm run dev:web -- --host 127.0.0.1 --port 5187 --strictPort` 运行，再用已安装的 ego-browser 执行 `ego-browser nodejs < tests/auth-tabs.browser.js`。测试通过时输出 `PASS`。

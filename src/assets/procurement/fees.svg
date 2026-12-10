@@ -1,0 +1,48 @@
+<svg viewBox="0 0 522 222" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="522.000000" height="222.000000" fill="none">
+	<defs>
+		<linearGradient id="paint_linear_3" x1="0" x2="159.905594" y1="0" y2="375.994202" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(241,251,250)" offset="0" stop-opacity="1" />
+			<stop stop-color="rgb(221,243,241)" offset="1" stop-opacity="1" />
+		</linearGradient>
+		<linearGradient id="paint_linear_4" x1="0" x2="50.729702" y1="0" y2="45.7561989" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(231,249,246)" offset="0" stop-opacity="1" />
+			<stop stop-color="rgb(139,205,199)" offset="1" stop-opacity="1" />
+		</linearGradient>
+	</defs>
+	<rect id="浅青渐变与主题装饰 · 原生SVG" width="522.000000" height="222.000000" x="0.000000" y="0.000000" />
+	<rect id="矩形 90" width="522.000000" height="222.000000" x="0.000000" y="0.000000" rx="9.000000" fill="url(#paint_linear_3)" />
+	<g id="组合 104" opacity="0.340000004">
+		<circle id="椭圆 173" cx="505" cy="244" r="124" fill="rgb(195,234,229)" />
+		<circle id="椭圆 174" cx="505" cy="244" r="98" stroke="rgb(255,255,255)" stroke-width="1.200000" />
+		<path id="矢量 286" d="M296 222C362 180 445 192 522 142" stroke="rgb(255,255,255)" stroke-width="2.000000" />
+	</g>
+	<g id="组合 105" opacity="0.469999999">
+		<ellipse id="椭圆 175" rx="70.000000" ry="6.000000" cx="455" cy="218" opacity="0.550000012" fill="rgb(155,210,203)" />
+		<g id="组合 106">
+			<rect id="矩形 91" width="46.000000" height="51.000000" x="0.000000" y="0.000000" rx="6.000000" fill="url(#paint_linear_4)" transform="matrix(0.978148,-0.207912,0.207912,0.978148,385.747,178.018)" />
+			<rect id="矩形 91" width="46.000000" height="51.000000" x="0.000000" y="0.000000" rx="6.000000" stroke="rgb(145,204,197)" stroke-width="1.000000" transform="matrix(0.978148,-0.207912,0.207912,0.978148,385.747,178.018)" />
+			<rect id="矩形 92" width="34.000000" height="12.000000" x="0.000000" y="0.000000" rx="2.000000" fill="rgb(242,255,252)" transform="matrix(0.978148,-0.207912,0.207912,0.978148,392.863,182.639)" />
+			<g id="组合 107">
+				<rect id="矩形 93" width="8.000000" height="5.000000" x="0.000000" y="0.000000" rx="1.500000" fill="rgb(244,255,253)" transform="matrix(0.978148,-0.207912,0.207912,0.978148,396.397,199.268)" />
+				<rect id="矩形 94" width="8.000000" height="5.000000" x="0.000000" y="0.000000" rx="1.500000" fill="rgb(244,255,253)" transform="matrix(0.978148,-0.207912,0.207912,0.978148,408.135,196.772)" />
+				<rect id="矩形 95" width="8.000000" height="5.000000" x="0.000000" y="0.000000" rx="1.500000" fill="rgb(244,255,253)" transform="matrix(0.978148,-0.207912,0.207912,0.978148,419.873,194.277)" />
+				<rect id="矩形 96" width="8.000000" height="5.000000" x="0.000000" y="0.000000" rx="1.500000" fill="rgb(244,255,253)" transform="matrix(0.978148,-0.207912,0.207912,0.978148,398.061,207.093)" />
+				<rect id="矩形 97" width="8.000000" height="5.000000" x="0.000000" y="0.000000" rx="1.500000" fill="rgb(244,255,253)" transform="matrix(0.978148,-0.207912,0.207912,0.978148,409.799,204.598)" />
+				<rect id="矩形 98" width="8.000000" height="5.000000" x="0.000000" y="0.000000" rx="1.500000" fill="rgb(244,255,253)" transform="matrix(0.978148,-0.207912,0.207912,0.978148,421.536,202.103)" />
+				<rect id="矩形 99" width="8.000000" height="5.000000" x="0.000000" y="0.000000" rx="1.500000" fill="rgb(244,255,253)" transform="matrix(0.978148,-0.207912,0.207912,0.978148,399.724,214.918)" />
+				<rect id="矩形 100" width="8.000000" height="5.000000" x="0.000000" y="0.000000" rx="1.500000" fill="rgb(244,255,253)" transform="matrix(0.978148,-0.207912,0.207912,0.978148,411.462,212.423)" />
+				<rect id="矩形 101" width="8.000000" height="5.000000" x="0.000000" y="0.000000" rx="1.500000" fill="rgb(244,255,253)" transform="matrix(0.978148,-0.207912,0.207912,0.978148,423.2,209.928)" />
+			</g>
+		</g>
+		<g id="组合 108">
+			<rect id="矩形 102" width="30.000000" height="27.000000" x="445.000000" y="192.000000" rx="4.000000" fill="rgb(159,216,208)" />
+			<ellipse id="椭圆 176" rx="15.000000" ry="5.000000" cx="460" cy="192" fill="rgb(210,239,234)" />
+			<ellipse id="椭圆 176" rx="15.000000" ry="5.000000" cx="460" cy="192" stroke="rgb(177,221,215)" stroke-width="1.000000" />
+			<path id="矢量 287" d="M445 200C445 206 475 206 475 200M445 208C445 214 475 214 475 208" stroke="rgb(221,245,239)" stroke-width="1.500000" />
+			<rect id="矩形 103" width="29.000000" height="20.000000" x="470.000000" y="202.000000" rx="4.000000" fill="rgb(165,218,210)" />
+			<ellipse id="椭圆 177" rx="14.500000" ry="5.000000" cx="484.5" cy="202" fill="rgb(215,242,237)" />
+			<ellipse id="椭圆 177" rx="14.500000" ry="5.000000" cx="484.5" cy="202" stroke="rgb(179,221,214)" stroke-width="1.000000" />
+			<path id="矢量 288" d="M470 210C470 216 499 216 499 210M470 217C470 222 499 222 499 217" stroke="rgb(229,248,244)" stroke-width="1.500000" />
+		</g>
+	</g>
+</svg>

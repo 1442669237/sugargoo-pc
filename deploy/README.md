@@ -15,6 +15,7 @@
 | --- | --- |
 | 前端构建产物 | `/opt/sugargoo-pc/dist/` |
 | Node API 与演示数据 | `/opt/sugargoo-pc/server/` |
+| 商品详情演示数据 | `/opt/sugargoo-pc/details.json` |
 | Nginx 原始配置 | 仓库 [nginx.conf](nginx.conf) → ECS `/etc/nginx/conf.d/sugargoo.conf` |
 | API 服务定义 | 仓库 [sugargoo-api.service](sugargoo-api.service) → ECS `/etc/systemd/system/sugargoo-api.service` |
 
@@ -35,7 +36,7 @@
   VITE_API_BASE_URL=/api npm run build
 
   COPYFILE_DISABLE=1 tar -czf /tmp/sugargoo-release.tgz \
-    dist server deploy/nginx.conf deploy/sugargoo-api.service
+    dist server details.json deploy/nginx.conf deploy/sugargoo-api.service
   tar -tzf /tmp/sugargoo-release.tgz | sed -n '1,15p'
 )
 ```
@@ -73,7 +74,7 @@
   install -d -m 0755 /opt/sugargoo-pc
   tar --no-same-owner -xzf /root/sugargoo-release.tgz -C /opt/sugargoo-pc
   cd /opt/sugargoo-pc
-  chmod -R a+rX dist server
+  chmod -R a+rX dist server details.json
   install -m 0644 deploy/nginx.conf /etc/nginx/conf.d/sugargoo.conf
   sed "s|/opt/node-v22.18.0-linux-x64/bin/node|/opt/$node_dir/bin/node|" \
     deploy/sugargoo-api.service > /etc/systemd/system/sugargoo-api.service
@@ -96,7 +97,7 @@
 
 ## 三、发布新版本
 
-在本机按「在本机打包」生成新包，用 Workbench 上传并替换 `/root/sugargoo-release.tgz`。以下命令适用于现有 ECS。它先在独立目录解包，再把旧的 `dist` 和 `server` 移到备份目录，最后启用新文件，过程会有短暂切换时间。
+在本机按「在本机打包」生成新包，用 Workbench 上传并替换 `/root/sugargoo-release.tgz`。以下命令适用于现有 ECS。它先在独立目录解包，再把旧的 `dist`、`server` 及已有的 `details.json` 移到备份目录，最后启用新文件，过程会有短暂切换时间。
 
 ```bash
 (
@@ -107,14 +108,18 @@
   tar --no-same-owner -xzf /root/sugargoo-release.tgz -C "$stage"
   test -s "$stage/dist/index.html"
   test -s "$stage/server/index.js"
+  test -s "$stage/details.json"
   test -d "$app/dist"
   test -d "$app/server"
-  chmod -R a+rX "$stage/dist" "$stage/server"
+  chmod -R a+rX "$stage/dist" "$stage/server" "$stage/details.json"
 
   backup=$(mktemp -d /opt/sugargoo-backup.XXXXXX)
   printf '本次备份目录：%s\n' "$backup"
   mv "$app/dist" "$app/server" "$backup/"
-  mv "$stage/dist" "$stage/server" "$app/"
+  if [ -f "$app/details.json" ]; then
+    mv "$app/details.json" "$backup/"
+  fi
+  mv "$stage/dist" "$stage/server" "$stage/details.json" "$app/"
   systemctl restart sugargoo-api
 )
 ```
@@ -134,9 +139,11 @@ curl -fsS -o /dev/null -w 'Node API HTTP %{http_code}\n' \
   http://127.0.0.1:3001/api/home
 curl -fsS -o /dev/null -w 'Nginx API HTTP %{http_code}\n' \
   http://127.0.0.1/api/home
+curl -fsS -o /dev/null -w '商品详情 API HTTP %{http_code}\n' \
+  http://127.0.0.1/api/products/detail
 ```
 
-两个服务应显示 `active` 和 `enabled`，首页及两个 API 检查都应返回 200。若首页显示 Nginx 欢迎页，检查 `nginx -T` 中当前站点的 `listen` 和 `root` 是否匹配本项目。
+两个服务应显示 `active` 和 `enabled`，首页及 API 检查都应返回 200。若首页显示 Nginx 欢迎页，检查 `nginx -T` 中当前站点的 `listen` 和 `root` 是否匹配本项目。
 
 **再从本机验收。** 在已配置的验收网络使用 ECS 公网 IP，正式上线时使用 HTTPS 域名。把下面示例地址替换为实际地址。
 
@@ -144,6 +151,7 @@ curl -fsS -o /dev/null -w 'Nginx API HTTP %{http_code}\n' \
 site_url=https://example.com
 curl -fsSI "$site_url/"
 curl -fsS -D - -o /dev/null "$site_url/api/home"
+curl -fsS -D - -o /dev/null "$site_url/api/products/detail"
 ```
 
 API 应返回 `200` 且 `Content-Type` 为 `application/json`。在浏览器打开首页，检查商品图片和列表是否加载，确认页面变化确实来自本次发布。
@@ -168,11 +176,13 @@ API 应返回 `200` 且 `Content-Type` 为 `application/json`。在浏览器打�
   test -s "$backup/server/index.js"
 
   retired=$(mktemp -d /opt/sugargoo-retired.XXXXXX)
-  for dir in dist server; do
-    if [ -d "$app/$dir" ]; then
-      mv "$app/$dir" "$retired/"
+  for entry in dist server details.json; do
+    if [ -e "$app/$entry" ]; then
+      mv "$app/$entry" "$retired/"
     fi
-    cp -a "$backup/$dir" "$app/"
+    if [ -e "$backup/$entry" ]; then
+      cp -a "$backup/$entry" "$app/"
+    fi
   done
   systemctl restart sugargoo-api
 )

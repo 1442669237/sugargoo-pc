@@ -1,15 +1,48 @@
 <template>
-  <header class="site-header">
+  <header ref="header" class="site-header">
     <div class="utility">
       <div class="wemimi-container utility-row">
         <nav :aria-label="t('wemimi.header.utility')" class="utility-links">
           <RouterLink :to="{ name: 'home', hash: '#about' }">{{ t('wemimi.about') }}</RouterLink>
           <RouterLink :to="{ name: 'home', hash: '#process' }">{{ t('nav.help') }}</RouterLink>
         </nav>
-        <p class="announcement">
+        <div
+          class="announcement"
+          @mouseenter="isAnnouncementHovered = true"
+          @mouseleave="isAnnouncementHovered = false"
+        >
           <img :src="wemimiImage('announcement.svg')" width="20" height="20" alt="" />
-          {{ t('wemimi.announcement') }}
-        </p>
+          <span class="announcement-label">{{ t('home.announcementLabel') }}</span>
+          <div class="announcement-window">
+            <RouterLink
+              class="announcement-link"
+              :to="{ name: announcements[announcementIndex].slug }"
+              :title="t(announcements[announcementIndex].key)"
+            >
+              <Transition :name="announcementDirection">
+                <span :key="announcementIndex" class="announcement-text">
+                  {{ t(announcements[announcementIndex].key) }}
+                </span>
+              </Transition>
+            </RouterLink>
+          </div>
+          <div class="announcement-controls">
+            <button
+              type="button"
+              :aria-label="t('home.previousAnnouncement')"
+              @click="moveAnnouncement(-1)"
+            >
+              ▲
+            </button>
+            <button
+              type="button"
+              :aria-label="t('home.nextAnnouncement')"
+              @click="moveAnnouncement(1)"
+            >
+              ▼
+            </button>
+          </div>
+        </div>
         <LocaleSettings class="header-settings" />
       </div>
     </div>
@@ -24,37 +57,39 @@
         >
           {{ t('nav.home') }}
         </RouterLink>
-        <RouterLink
-          :to="{ name: 'home', hash: '#transfer' }"
-          :class="{ active: route.hash === '#transfer' }"
-        >
+        <RouterLink :to="{ name: 'forwarding' }" :class="{ active: route.name === 'forwarding' }">
           {{ t('wemimi.forwarding') }}
         </RouterLink>
-        <button type="button" @click="emit('notice', t('wemimi.procurement'))">
+        <RouterLink :to="{ name: 'procurement' }" :class="{ active: route.name === 'procurement' }">
           {{ t('wemimi.procurement') }}
-        </button>
+        </RouterLink>
       </nav>
-      <ProductSearch class="header-search" compact @search="emit('search', $event)" />
+      <Transition name="header-search">
+        <ProductSearch
+          v-if="route.name !== 'home' || homeSearchPassed"
+          class="header-search"
+          compact
+          @search="(query, type) => emit('search', query, type)"
+        />
+      </Transition>
       <div class="account-tools">
-        <button type="button" class="login" @click="emit('notice', t('wemimi.header.login'))">
+        <RouterLink class="login" :to="{ name: 'login' }" :aria-label="t('wemimi.header.login')">
           <img :src="wemimiImage('account.svg')" width="22" height="22" alt="" />
           <span>{{ t('wemimi.header.login') }}</span>
-        </button>
-        <button
-          type="button"
-          class="cart"
-          :aria-label="`${t('nav.cart')} (0)`"
-          @click="emit('notice', t('nav.cart'), t('cart.empty'))"
-        >
+        </RouterLink>
+        <RouterLink class="cart" to="/cart" :aria-label="`${t('nav.cart')} (${cart.count})`">
           <img :src="wemimiImage('cart.svg')" width="31" height="28" alt="" />
-          <span aria-hidden="true">0</span>
-        </button>
+          <span aria-hidden="true">{{ cart.count }}</span>
+        </RouterLink>
       </div>
     </div>
   </header>
 </template>
 
 <script setup>
+import { ref, watchPostEffect } from 'vue'
+import { announcements } from '@/router/announcements'
+import { useCartStore } from '@/stores/cart'
 import { useRoute } from 'vue-router'
 import LocaleSettings from '@/components/LocaleSettings.vue'
 import ProductSearch from '@/components/home/ProductSearch.vue'
@@ -62,13 +97,63 @@ import { t } from '@/i18n'
 import { wemimiImage } from '@/utils/assets'
 
 const emit = defineEmits(['notice', 'search'])
+const cart = useCartStore()
 const route = useRoute()
+const header = ref(null)
+const isAnnouncementHovered = ref(false)
+const announcementIndex = ref(0)
+const announcementDirection = ref('slide-up')
+
+function moveAnnouncement(step) {
+  announcementDirection.value = step > 0 ? 'slide-up' : 'slide-down'
+  announcementIndex.value =
+    (announcementIndex.value + step + announcements.length) % announcements.length
+}
+
+watchPostEffect((onCleanup) => {
+  if (isAnnouncementHovered.value) return
+
+  // Restart the reading interval after each automatic or manual change.
+  const current = announcementIndex.value
+  const timer = window.setTimeout(() => {
+    if (current === announcementIndex.value) moveAnnouncement(1)
+  }, 5000)
+  onCleanup(() => window.clearTimeout(timer))
+})
+
+const homeSearchPassed = ref(false)
+
+watchPostEffect((onCleanup) => {
+  if (route.name !== 'home' || !header.value) {
+    homeSearchPassed.value = false
+    return
+  }
+
+  const heroSearch = document.getElementById('search')
+  if (!heroSearch) return
+
+  function updateVisibility() {
+    homeSearchPassed.value =
+      heroSearch.getBoundingClientRect().bottom <= header.value.getBoundingClientRect().bottom
+  }
+
+  updateVisibility()
+  const observer = new ResizeObserver(updateVisibility)
+  observer.observe(header.value)
+  observer.observe(heroSearch)
+  window.addEventListener('scroll', updateVisibility, { passive: true })
+  onCleanup(() => {
+    observer.disconnect()
+    window.removeEventListener('scroll', updateVisibility)
+  })
+})
 </script>
 
 <style scoped>
 .site-header {
-  position: relative;
-  z-index: 1;
+  position: sticky;
+  top: 0;
+  z-index: 10;
   color: #141b24;
   background: white;
 }
@@ -79,7 +164,7 @@ const route = useRoute()
 .utility-row {
   display: grid;
   min-height: 40px;
-  grid-template-columns: minmax(max-content, 1fr) auto minmax(max-content, 1fr);
+  grid-template-columns: minmax(0, 1fr) fit-content(calc(100% - 42rem)) minmax(0, 1fr);
   align-items: center;
   gap: 12px;
 }
@@ -98,8 +183,85 @@ const route = useRoute()
   border-left: 1px solid #d3d8e0;
 }
 .announcement {
+  --announcement-slot: min(520px, 48vw);
+  min-width: 0;
   justify-content: center;
   gap: 8px;
+}
+.announcement-label {
+  flex: none;
+  white-space: nowrap;
+}
+.announcement-window {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  inset-inline-start: -6px;
+  width: calc(var(--announcement-slot) * 2 / 3);
+  height: 20px;
+  line-height: 20px;
+}
+.announcement-link {
+  position: relative;
+  display: block;
+  overflow: hidden;
+}
+.announcement-link:hover,
+.announcement-link:focus-visible {
+  text-decoration: underline;
+}
+.announcement-link:focus-visible {
+  outline-offset: -2px;
+}
+.announcement-text {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.announcement-controls {
+  display: grid;
+  flex: none;
+}
+.announcement-controls button {
+  width: 24px;
+  height: 14px;
+  display: grid;
+  justify-items: center;
+  align-items: end;
+  padding-bottom: 1px;
+  font-size: 9px;
+  line-height: 8px;
+  color: #747980;
+}
+.announcement-controls button + button {
+  align-items: start;
+  padding: 1px 0 0;
+}
+.announcement-controls button:hover,
+.announcement-controls button:focus-visible {
+  color: #008a80;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .slide-up-enter-active,
+  .slide-up-leave-active,
+  .slide-down-enter-active,
+  .slide-down-leave-active {
+    transition: transform 260ms ease;
+  }
+  .slide-up-leave-active,
+  .slide-down-leave-active {
+    position: absolute;
+    inset: 0;
+  }
+  .slide-up-enter-from,
+  .slide-down-leave-to {
+    transform: translateY(100%);
+  }
+  .slide-down-enter-from,
+  .slide-up-leave-to {
+    transform: translateY(-100%);
+  }
 }
 .header-settings {
   justify-self: end;
@@ -140,6 +302,17 @@ const route = useRoute()
   background: #00bdab;
   content: '';
 }
+@media (prefers-reduced-motion: no-preference) {
+  .header-search-enter-active {
+    transition:
+      opacity 220ms ease-out,
+      transform 220ms ease-out;
+  }
+  .header-search-enter-from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
 .header-search {
   flex: 1 1 462px;
   max-width: 462px;
@@ -151,7 +324,7 @@ const route = useRoute()
 .login,
 .cart {
   padding-inline: 24px;
-  border-left: 1px solid #e1e3e7;
+  /* border-left: 1px solid #e1e3e7; */
 }
 .login {
   gap: 12px;
@@ -160,8 +333,14 @@ const route = useRoute()
   font-weight: 500;
 }
 .cart {
+  flex-shrink: 0;
   position: relative;
   padding-right: 29px;
+}
+.cart img {
+  width: 31px;
+  height: 28px;
+  max-width: none;
 }
 .cart span {
   position: absolute;
@@ -213,6 +392,7 @@ a:hover,
   .announcement {
     grid-column: 1 / -1;
     grid-row: 2;
+    --announcement-slot: min(520px, calc(100% - 60px));
   }
 }
 

@@ -1,30 +1,81 @@
 <template>
   <form class="product-search" :class="{ compact }" role="search" @submit.prevent="submit">
-    <span class="search-type">{{ t('wemimi.search.product') }}</span>
+    <ElDropdown
+      class="search-type"
+      trigger="click"
+      placement="bottom-start"
+      popper-class="product-search-menu"
+      @command="searchType = $event"
+      @visible-change="menuOpen = $event"
+    >
+      <button type="button" class="search-type-trigger">
+        {{ t(`wemimi.search.${searchType}`) }}
+        <img
+          :class="{ open: menuOpen }"
+          class="local-icon"
+          src="/iconfont/chevron-down.svg"
+          width="12"
+          height="12"
+          alt=""
+        />
+      </button>
+      <template #dropdown>
+        <ElDropdownMenu>
+          <ElDropdownItem
+            v-for="type in searchTypes"
+            :key="type"
+            :command="type"
+            :class="{ 'is-selected': searchType === type }"
+            :aria-current="searchType === type ? 'true' : undefined"
+          >
+            {{ t(`wemimi.search.${type}`) }}
+          </ElDropdownItem>
+        </ElDropdownMenu>
+      </template>
+    </ElDropdown>
     <input
       v-model.trim="query"
       type="search"
-      :aria-label="t('wemimi.search.placeholder')"
-      :placeholder="t(compact ? 'wemimi.search.linkPlaceholder' : 'wemimi.search.placeholder')"
-      required
+      :aria-label="placeholder"
+      :placeholder="placeholder"
     />
-    <button type="submit" :aria-label="t('search.submit')">
+    <button
+      type="submit"
+      class="search-submit"
+      :aria-label="t(searchType === 'shop' ? 'search.shopSubmit' : 'search.submit')"
+    >
       <img :src="wemimiImage('search.svg')" alt="" width="21" height="21" />
     </button>
   </form>
 </template>
 
 <script setup>
-import { ref } from 'vue'
+import { computed, ref } from 'vue'
+import { ElDropdown, ElDropdownItem, ElDropdownMenu } from 'element-plus'
+import 'element-plus/es/components/dropdown/style/css'
+import 'element-plus/es/components/dropdown-item/style/css'
+import 'element-plus/es/components/dropdown-menu/style/css'
 import { t } from '@/i18n'
 import { wemimiImage } from '@/utils/assets'
+import { showToast } from '@/utils/toast'
 
-defineProps({ compact: Boolean })
+const props = defineProps({ compact: Boolean })
 const emit = defineEmits(['search'])
 const query = ref('')
+const searchTypes = ['product', 'shop']
+const searchType = ref('product')
+const menuOpen = ref(false)
+const placeholder = computed(() => {
+  if (searchType.value === 'shop') return t('search.shopPlaceholder')
+  return t(props.compact ? 'wemimi.search.linkPlaceholder' : 'wemimi.search.placeholder')
+})
 
 function submit() {
-  if (query.value) emit('search', query.value)
+  if (!query.value) {
+    showToast(t('search.emptyQuery'))
+    return
+  }
+  emit('search', query.value, searchType.value)
 }
 </script>
 
@@ -44,10 +95,23 @@ function submit() {
 
 .search-type {
   flex-shrink: 0;
-  padding-inline: 26px 20px;
   border-right: 1px solid #e2e6ec;
-  line-height: 31px;
+}
+
+.search-type-trigger {
+  display: flex;
+  min-height: 36px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding-inline: 18px;
+  color: #303635;
+  white-space: nowrap;
   font-weight: 500;
+}
+
+.search-type-trigger .open {
+  transform: rotate(180deg);
 }
 
 input {
@@ -61,7 +125,7 @@ input::placeholder {
   color: #727982;
 }
 
-button {
+.search-submit {
   display: grid;
   flex: 0 0 87px;
   height: 100%;
@@ -70,7 +134,7 @@ button {
   background: #00a99a;
 }
 
-button:hover {
+.search-submit:hover {
   filter: brightness(0.92);
 }
 
@@ -82,22 +146,21 @@ button:hover {
   box-shadow: none;
 }
 
-.compact .search-type {
-  padding-inline: 18px 14px;
-  line-height: 22px;
+.compact .search-type-trigger {
+  padding-inline: 14px;
 }
 
 .compact input {
   padding-inline: 14px;
 }
 
-.compact button {
+.compact .search-submit {
   flex-basis: 63px;
   background: #303635;
 }
 
 @media (max-width: 540px) {
-  .search-type {
+  .search-type-trigger {
     padding-inline: 12px;
   }
 
@@ -106,8 +169,47 @@ button:hover {
     font-size: 14px;
   }
 
-  button {
+  .search-submit {
     flex-basis: 52px;
   }
+}
+</style>
+
+<style>
+.product-search-menu.el-popper {
+  --el-popper-border-radius: 8px;
+}
+
+.product-search-menu .el-dropdown-menu {
+  min-width: 128px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.product-search-menu .el-dropdown-menu__item {
+  min-height: 40px;
+  padding-inline: 16px;
+  color: #303635;
+  font-size: 14px;
+}
+
+.product-search-menu .el-dropdown-menu__item + .el-dropdown-menu__item {
+  border-top: 1px solid #e2e6ec;
+}
+
+.product-search-menu .el-dropdown-menu__item:focus {
+  background: transparent;
+  color: #303635;
+}
+
+.product-search-menu .el-dropdown-menu__item:hover,
+.product-search-menu .el-dropdown-menu__item.is-selected {
+  background: transparent;
+  color: #00a8b8;
+}
+
+.product-search-menu .el-dropdown-menu__item:focus-visible {
+  outline-offset: -2px;
 }
 </style>

@@ -1,0 +1,19 @@
+<svg viewBox="0 0 52 52" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="52.000000" height="52.000000" fill="none" customFrame="url(#clipPath_10)">
+	<defs>
+		<clipPath id="clipPath_10">
+			<rect width="52.000000" height="52.000000" x="0.000000" y="0.000000" rx="26.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<clipPath id="clipPath_11">
+			<rect width="26.000000" height="26.000000" x="13.000000" y="13.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+	</defs>
+	<rect id="步骤圆形" width="52.000000" height="52.000000" x="0.000000" y="0.000000" rx="26.000000" fill="rgb(249,251,254)" />
+	<g id="流程图标" clip-path="url(#clipPath_11)" customFrame="url(#clipPath_11)">
+		<rect id="流程图标" width="26.000000" height="26.000000" x="13.000000" y="13.000000" />
+		<circle id="椭圆 271" cx="26" cy="18.4169922" r="3.25" stroke="rgb(130,148,176)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.600000" />
+		<circle id="椭圆 272" cx="19.4999599" cy="29.2503262" r="4.33333349" stroke="rgb(130,148,176)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.600000" />
+		<circle id="椭圆 273" cx="32.499958" cy="29.2503262" r="4.33333349" stroke="rgb(130,148,176)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.600000" />
+		<path id="矢量 371" d="M26 21.667L26 27.0837M22.75 32.5003L26 35.7503L29.25 32.5003M17.3334 26.0003L19.5 29.2503L23.8334 30.3337M30.3334 30.3337L32.5 29.2503L34.6667 26.0003" fill-rule="nonzero" stroke="rgb(130,148,176)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.600000" />
+	</g>
+	<rect id="步骤圆形" width="51.000000" height="51.000000" x="0.500000" y="0.500000" rx="25.500000" stroke="rgb(201,212,227)" stroke-width="1.000000" />
+</svg>

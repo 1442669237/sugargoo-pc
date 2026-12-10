@@ -1,0 +1,31 @@
+<svg viewBox="0 0 310 140" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.000000" height="140.000000" fill="none" clip-path="url(#clipPath_6)" customFrame="url(#clipPath_6)">
+	<defs>
+		<clipPath id="clipPath_6">
+			<rect width="310.000000" height="140.000000" x="0.000000" y="0.000000" rx="8.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<clipPath id="clipPath_7">
+			<rect width="229.999985" height="129.636368" x="40.000000" y="13.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<clipPath id="clipPath_8">
+			<rect width="38.000000" height="38.000000" x="136.000000" y="29.000000" rx="19.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<clipPath id="clipPath_9">
+			<rect width="38.000000" height="38.000000" x="136.000000" y="29.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+	</defs>
+	<rect id="国家封面" width="310.000000" height="140.000000" x="0.000000" y="0.000000" rx="8.000000" fill="rgb(96,48,148)" />
+	<g id="国家轮廓 · 矢量示意" clip-path="url(#clipPath_7)" customFrame="url(#clipPath_7)">
+		<rect id="国家轮廓 · 矢量示意" width="229.999985" height="129.636368" x="40.000000" y="13.000000" />
+		<path id="矢量 800" d="M144.546 27.6362L161.273 48.5453L186.364 52.7271L203.091 79.909L190.546 105L171.727 121.727L155 142.636L123.636 132.182L111.091 107.091L94.3638 88.2726L109 67.3635L111.091 44.3635L136.182 35.9999L144.546 27.6362Z" opacity="0.800000012" fill="rgb(150,101,195)" fill-rule="nonzero" />
+	</g>
+	<g id="国旗" clip-path="url(#clipPath_8)" customFrame="url(#clipPath_8)">
+		<rect id="国旗" width="38.000000" height="38.000000" x="136.000000" y="29.000000" rx="19.000000" fill="rgb(255,255,255)" />
+		<g id="国旗 · SVG" clip-path="url(#clipPath_9)" customFrame="url(#clipPath_9)">
+			<rect id="国旗 · SVG" width="38.000000" height="38.000000" x="136.000000" y="29.000000" />
+			<rect id="矩形 231" width="38.000000" height="38.000000" x="136.000000" y="29.000000" fill="rgb(255,255,255)" />
+			<rect id="矩形 232" width="12.666667" height="38.000000" x="136.000000" y="29.000000" fill="rgb(25,62,159)" />
+			<rect id="矩形 233" width="12.666667" height="38.000000" x="161.333496" y="29.000000" fill="rgb(229,47,69)" />
+		</g>
+	</g>
+
+</svg>

@@ -52,6 +52,14 @@ export async function startServer({ port = Number(process.env.API_PORT || 3001) 
         const data = JSON.parse(await readFile(currenciesFile, 'utf8'))
         return reply(200, data)
       }
+      if (url.pathname === '/api/products/detail') {
+        if (request.method !== 'GET') {
+          response.setHeader('Allow', 'GET')
+          return fail(405, 'METHOD_GET_ONLY')
+        }
+        const data = await readFile(new URL('../details.json', import.meta.url), 'utf8')
+        return reply(200, JSON.parse(data))
+      }
       if (url.pathname === '/api/home' || url.pathname === '/api/products') {
         if (request.method !== 'GET') {
           response.setHeader('Allow', 'GET')
@@ -100,6 +108,28 @@ export async function startServer({ port = Number(process.env.API_PORT || 3001) 
           amount: 38 + Math.ceil(weight / 500) * 24,
           estimatedDays: '7–15',
           mock: true,
+          // Pixso provides carrier quotes for this parcel only.
+          ...(body.destination === 'AM' &&
+          body.region === 'Erevan' &&
+          body.goodsType === 'clothing' &&
+          weight === 23 &&
+          Number(body.length) === 3 &&
+          Number(body.width) === 2 &&
+          Number(body.height) === 1
+            ? {
+                routes: [
+                  {
+                    id: 'EUB',
+                    amount: 45.5,
+                    weight: 100,
+                    days: '10-25',
+                    rates: [25.5, 25.5, 20, 0, 0, 0],
+                    fees: [25.5, 0, 20, 0, 0, 0],
+                  },
+                  { id: 'DHL', amount: 430, weight: 500, days: '3-7' },
+                ],
+              }
+            : {}),
         })
       }
       fail(404, 'NOT_FOUND')

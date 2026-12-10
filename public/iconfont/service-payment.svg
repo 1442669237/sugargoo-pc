@@ -1,0 +1,19 @@
+<svg viewBox="0 0 58 58" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="58.000000" height="58.000000" fill="none" customFrame="url(#clipPath_6)">
+	<defs>
+		<clipPath id="clipPath_6">
+			<rect width="58.000000" height="58.000000" x="0.000000" y="0.000000" rx="29.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<clipPath id="clipPath_7">
+			<rect width="28.000000" height="28.000000" x="15.000000" y="15.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+	</defs>
+	<rect id="步骤图标" width="58.000000" height="58.000000" x="0.000000" y="0.000000" rx="29.000000" fill="rgb(255,255,255)" />
+	<g id="pay · SVG" clip-path="url(#clipPath_7)" customFrame="url(#clipPath_7)">
+		<rect id="pay · SVG" width="28.000000" height="28.000000" x="15.000000" y="15.000000" />
+		<g id="组合 117">
+			<rect id="矩形 136" width="21.000000" height="16.333332" x="18.500000" y="20.833008" rx="2.333333" stroke="rgb(119,133,153)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.925000" />
+			<path id="矢量 382" d="M18.5 26.667L39.5 26.667M23.1667 32.5003L27.8333 32.5003" stroke="rgb(119,133,153)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.925000" />
+		</g>
+	</g>
+	<rect id="步骤图标" width="57.000000" height="57.000000" x="0.500000" y="0.500000" rx="28.500000" stroke="rgb(213,221,231)" stroke-width="1.000000" />
+</svg>

@@ -29,7 +29,7 @@
 }
 .hero h1 {
   max-width: 850px;
-  font-size: clamp(40px, 4vw, 60px);
+  font-size: clamp(40px, 4vw, 58px);
   line-height: 1.4;
   font-weight: 700;
 }
@@ -52,12 +52,12 @@
 .hero h1 span::before {
   left: -8px;
   width: 140px;
-  background-image: url('/images/wemimi-home/swoosh-teal.svg');
+  background-image: var(--home-swoosh-teal);
 }
 .hero h1 span::after {
   right: -24px;
   width: 80px;
-  background-image: url('/images/wemimi-home/swoosh-yellow.svg');
+  background-image: var(--home-swoosh-yellow);
 }
 .hero-content > p {
   margin-block: 6px 26px;

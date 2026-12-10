@@ -1,0 +1,20 @@
+<svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="60.000000" height="60.000000" fill="none" customFrame="url(#clipPath_26)">
+	<defs>
+		<clipPath id="clipPath_26">
+			<rect width="60.000000" height="60.000000" x="0.000000" y="0.000000" rx="16.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<clipPath id="clipPath_27">
+			<rect width="32.000000" height="32.000000" x="14.000000" y="14.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+	</defs>
+	<rect id="服务图标底" width="60.000000" height="60.000000" x="0.000000" y="0.000000" rx="16.000000" fill="rgb(221,248,245)" />
+	<g id="camera · SVG" clip-path="url(#clipPath_27)" customFrame="url(#clipPath_27)">
+		<rect id="camera · SVG" width="32.000000" height="32.000000" x="14.000000" y="14.000000" />
+		<g id="组合 135">
+			<rect id="矩形 138" width="24.000000" height="20.000000" x="18.000000" y="22.000000" rx="2.666667" stroke="rgb(0,159,152)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.333333" />
+			<path id="矢量 417" d="M23.3333 22L26 18L34 18L36.6667 22" fill-rule="nonzero" stroke="rgb(0,159,152)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.333333" />
+			<circle id="椭圆 280" cx="30.000021" cy="31.333334" r="5.33333349" stroke="rgb(0,159,152)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.333333" />
+			<path id="矢量 418" d="M37.3333 26L37.4667 26" stroke="rgb(0,159,152)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.333333" />
+		</g>
+	</g>
+</svg>

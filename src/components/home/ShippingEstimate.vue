@@ -9,7 +9,9 @@
     <div class="estimate-heading">
       <h2 id="estimate-title">{{ t('shipping.formTitle') }}</h2>
       <form method="dialog">
-        <button :aria-label="t('common.closeDialog')">×</button>
+        <button :aria-label="t('common.closeDialog')">
+          <img class="local-icon" src="/iconfont/close.svg" width="18" height="18" alt="" />
+        </button>
       </form>
     </div>
     <form class="estimate-form" @submit.prevent="estimate">

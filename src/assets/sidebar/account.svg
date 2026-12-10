@@ -1,0 +1,18 @@
+<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48.000000" height="48.000000" fill="none" customFrame="url(#clipPath_0)">
+	<defs>
+		<clipPath id="clipPath_0">
+			<rect width="48.000000" height="48.000000" x="0.000000" y="0.000000" rx="10.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<clipPath id="clipPath_1">
+			<rect width="24.000000" height="24.000000" x="12.000000" y="12.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+	</defs>
+	<rect id="个人中心 · Default" width="48.000000" height="48.000000" x="0.000000" y="0.000000" rx="10.000000" />
+	<g id="个人中心 · SVG" clip-path="url(#clipPath_1)" customFrame="url(#clipPath_1)">
+		<rect id="个人中心 · SVG" width="24.000000" height="24.000000" x="12.000000" y="12.000000" />
+		<g id="组合 219">
+			<circle id="椭圆 484" cx="24.0000248" cy="19.500391" r="3.60000038" stroke="rgb(59,75,90)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.750000" />
+			<path id="矢量 809" d="M16.5 33L16.5 31C16.5 29.4162 17.0014 27.873 17.9324 26.5916C18.8633 25.3103 20.176 24.3565 21.6824 23.8671C23.1887 23.3776 24.8113 23.3776 26.3176 23.8671C27.824 24.3565 29.1367 25.3103 30.0676 26.5916C30.9986 27.873 31.5 29.4162 31.5 31L31.5 33" fill-rule="nonzero" stroke="rgb(59,75,90)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.750000" />
+		</g>
+	</g>
+</svg>

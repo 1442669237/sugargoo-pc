@@ -1,0 +1,18 @@
+<svg viewBox="0 0 66 66" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="66.000000" height="66.000000" fill="none" customFrame="url(#clipPath_4)">
+	<defs>
+		<clipPath id="clipPath_4">
+			<rect width="66.000000" height="66.000000" x="0.000000" y="0.000000" rx="33.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+		<clipPath id="clipPath_5">
+			<rect width="50.000000" height="22.000000" x="8.000000" y="19.000000" fill="rgb(255,255,255)" />
+		</clipPath>
+	</defs>
+	<rect id="DHL 标识" width="66.000000" height="66.000000" x="0.000000" y="0.000000" rx="33.000000" fill="rgb(255,204,0)" />
+	<g id="DHL · 矢量标识" clip-path="url(#clipPath_5)" customFrame="url(#clipPath_5)">
+		<rect id="DHL · 矢量标识" width="50.000000" height="22.000000" x="8.000000" y="19.000000" />
+		<g id="组合 202">
+			<path id="矢量 739" d="M8 26.5L18 26.5L17 28L8 28L8 26.5ZM8 29.5L16 29.5L15 31L8 31L8 29.5ZM8 32.5L14 32.5L13 34L8 34L8 32.5ZM50 26.5L58 26.5L58 28L49 28L50 26.5ZM48 29.5L58 29.5L58 31L47 31L48 29.5ZM46 32.5L58 32.5L58 34L45 34L46 32.5Z" fill="rgb(212,5,17)" fill-rule="nonzero" />
+			<path id="矢量 740" d="M20 24L32.5 24C35.1667 24 35.6667 25.3333 34 28L29 35L14 35L19 27.5L26 27.5L23 31.5L26.5 31.5L29.5 27L18 27L20 24ZM35 24L41.5 24L38.5 29L42.5 29L45.5 24L52 24L45 35L38.5 35L41 31L37 31L34.5 35L28 35L35 24ZM53 24L58 24L53 31.5L58 31.5L55.5 35L46 35L53 24Z" fill="rgb(212,5,17)" fill-rule="nonzero" />
+		</g>
+	</g>
+</svg>
