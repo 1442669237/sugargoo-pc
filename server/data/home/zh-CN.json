@@ -319,5 +319,43 @@
       "title": "给平凡日常，添一点新意。",
       "id": "stories-3"
     }
+  ],
+  "recommendedRoutes": [
+    {
+      "id": "us",
+      "country": "美国",
+      "name": "US$18–10000",
+      "firstWeightUsd": 12.98,
+      "additionalWeightUsd": 7.21,
+      "days": "7–13",
+      "billing": "actual"
+    },
+    {
+      "id": "gb",
+      "country": "英国",
+      "name": "重量限段–计体重",
+      "firstWeightUsd": 4.76,
+      "additionalWeightUsd": 4.76,
+      "days": "7–13",
+      "billing": "volume"
+    },
+    {
+      "id": "ca",
+      "country": "加拿大",
+      "name": "CA单独–计体重",
+      "firstWeightUsd": 7.93,
+      "additionalWeightUsd": 7.93,
+      "days": "8–16",
+      "billing": "volume"
+    },
+    {
+      "id": "fr",
+      "country": "法国",
+      "name": "FR6等专线–计体重",
+      "firstWeightUsd": 6.2,
+      "additionalWeightUsd": 6.2,
+      "days": "7–11",
+      "billing": "volume"
+    }
   ]
 }

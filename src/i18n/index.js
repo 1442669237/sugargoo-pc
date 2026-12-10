@@ -11,7 +11,7 @@ export const i18n = createI18n({
 })
 
 export const languages = [
-  { code: 'zh-CN', label: '中文' },
+  { code: 'zh-CN', label: '简体中文' },
   { code: 'en-US', label: 'English' },
   { code: 'es-ES', label: 'Español' },
 ]

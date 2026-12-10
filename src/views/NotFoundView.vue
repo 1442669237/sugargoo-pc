@@ -4,11 +4,11 @@ import { RouterLink } from 'vue-router'
 </script>
 
 <template>
-  <section class="not-found">
+  <main id="main-content" class="not-found" tabindex="-1">
     <h1>404</h1>
     <p>{{ t('notFound.description') }}</p>
     <RouterLink :to="{ name: 'home' }">{{ t('notFound.backHome') }}</RouterLink>
-  </section>
+  </main>
 </template>
 
 <style scoped>

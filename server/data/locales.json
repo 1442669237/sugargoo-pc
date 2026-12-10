@@ -15,7 +15,8 @@
       "GB": "英国",
       "CA": "加拿大",
       "AU": "澳大利亚",
-      "JP": "日本"
+      "JP": "日本",
+      "FR": "法国"
     },
     "goodsTypes": {
       "clothing": "普通服饰",
@@ -40,7 +41,8 @@
       "GB": "United Kingdom",
       "CA": "Canada",
       "AU": "Australia",
-      "JP": "Japan"
+      "JP": "Japan",
+      "FR": "France"
     },
     "goodsTypes": {
       "clothing": "Clothing",
@@ -65,7 +67,8 @@
       "GB": "Reino Unido",
       "CA": "Canadá",
       "AU": "Australia",
-      "JP": "Japón"
+      "JP": "Japón",
+      "FR": "Francia"
     },
     "goodsTypes": {
       "clothing": "Ropa",

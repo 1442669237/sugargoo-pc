@@ -319,5 +319,43 @@
       "title": "Add something new to your everyday life.",
       "id": "stories-3"
     }
+  ],
+  "recommendedRoutes": [
+    {
+      "id": "us",
+      "country": "United States",
+      "name": "US$18–10000",
+      "firstWeightUsd": 12.98,
+      "additionalWeightUsd": 7.21,
+      "days": "7–13",
+      "billing": "actual"
+    },
+    {
+      "id": "gb",
+      "country": "United Kingdom",
+      "name": "Weight bands – volumetric",
+      "firstWeightUsd": 4.76,
+      "additionalWeightUsd": 4.76,
+      "days": "7–13",
+      "billing": "volume"
+    },
+    {
+      "id": "ca",
+      "country": "Canada",
+      "name": "CA dedicated – volumetric",
+      "firstWeightUsd": 7.93,
+      "additionalWeightUsd": 7.93,
+      "days": "8–16",
+      "billing": "volume"
+    },
+    {
+      "id": "fr",
+      "country": "France",
+      "name": "FR6 dedicated – volumetric",
+      "firstWeightUsd": 6.2,
+      "additionalWeightUsd": 6.2,
+      "days": "7–11",
+      "billing": "volume"
+    }
   ]
 }

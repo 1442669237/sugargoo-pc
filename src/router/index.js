@@ -25,13 +25,13 @@ const router = createRouter({
     },
   ],
   scrollBehavior(to, from, savedPosition) {
-    return savedPosition || { top: 0 }
+    return savedPosition || (to.hash ? { el: to.hash, top: 12 } : { top: 0 })
   },
 })
 
 router.afterEach((to, from, failure) => {
   if (failure) return
-  const appName = import.meta.env.VITE_APP_NAME || 'SUGARGOO'
+  const appName = import.meta.env.VITE_APP_NAME || 'Wemimi'
   document.title = to.meta.title ? t(to.meta.title) + ' · ' + appName : appName
 })
 

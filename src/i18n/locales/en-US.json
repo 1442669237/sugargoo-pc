@@ -20,7 +20,7 @@
     "shipping": "Shipping",
     "guide": "Shopping guide",
     "help": "Help center",
-    "homeLabel": "SUGARGOO home",
+    "homeLabel": "Wemimi home",
     "mainLabel": "Main navigation",
     "cart": "Cart",
     "login": "Log in",
@@ -33,7 +33,7 @@
     "loadFailed": "Could not load the homepage: {error}. Please check that the local API is running."
   },
   "cart": {
-    "empty": "Your cart is empty. Discover something you love first."
+    "empty": "Your cart is empty."
   },
   "hero": {
     "title": "Find your favorites in China,",
@@ -127,7 +127,8 @@
     "GB": "United Kingdom",
     "CA": "Canada",
     "AU": "Australia",
-    "JP": "Japan"
+    "JP": "Japan",
+    "FR": "France"
   },
   "goodsTypes": {
     "clothing": "Clothing",
@@ -179,5 +180,116 @@
     "timeout": "Request timed out. Please try again",
     "requestFailed": "Request failed. Please try again",
     "network": "Connection failed. Please check your network"
+  },
+  "wemimi": {
+    "about": "About us",
+    "forwarding": "Forwarding",
+    "procurement": "Custom sourcing",
+    "announcement": "New members get 1,000 points and up to $10 off international shipping!",
+    "unavailable": "This service is not available yet.",
+    "header": {
+      "utility": "Quick links",
+      "login": "Log in / Sign up"
+    },
+    "search": {
+      "product": "Products",
+      "linkPlaceholder": "Enter a product link",
+      "placeholder": "Enter a product link or keyword",
+      "unavailable": "Product link received: {query}. Link lookup is not available yet.",
+      "loading": "Searching for products…",
+      "catalog": "Results from the local product catalog",
+      "empty": "No matching products found."
+    },
+    "hero": {
+      "title": "Find it in China",
+      "accent": "Get it at home",
+      "description": "Shopping, forwarding and worldwide delivery in one place"
+    },
+    "shortcuts": {
+      "guide": "Getting started",
+      "guideDescription": "See how shopping works",
+      "discord": "Join Discord",
+      "discordDescription": "Get the latest updates",
+      "welcome": "Welcome offer",
+      "estimate": "Shipping estimate",
+      "estimateDescription": "Check shipping costs"
+    },
+    "process": {
+      "title": "Shop with Wemimi",
+      "description": "Get your favorite finds delivered in four steps",
+      "order": {
+        "title": "Place a shopping order",
+        "description": "Paste a link and we’ll buy it for you"
+      },
+      "warehouse": {
+        "title": "Warehouse check-in",
+        "description": "We receive and scan your items"
+      },
+      "shipping": {
+        "title": "Choose international shipping",
+        "description": "Pick a trackable shipping route"
+      },
+      "delivery": {
+        "title": "Receive your parcel",
+        "description": "Get your finds at your door"
+      }
+    },
+    "routes": {
+      "title": "Recommended routes",
+      "description": "Compare shipping options to popular destinations",
+      "firstWeight": "First 500 g",
+      "additionalWeight": "Each additional 500 g",
+      "transit": "Estimated delivery",
+      "billing": "Billing method",
+      "days": "{days} days",
+      "actual": "Actual weight",
+      "volume": "Volumetric weight",
+      "previous": "Previous route",
+      "next": "Next route",
+      "empty": "No recommended routes available"
+    },
+    "transfer": {
+      "title": "Start shopping globally",
+      "description": "Create a forwarding order for convenient, affordable international shipping.",
+      "create": "Create a forwarding order",
+      "safety": {
+        "title": "Safe and reliable",
+        "description": "Track your parcel throughout"
+      },
+      "speed": {
+        "title": "Easy shipping",
+        "description": "Choose from multiple routes"
+      },
+      "care": {
+        "title": "Support when you need it",
+        "description": "24/7 customer support"
+      }
+    },
+    "footer": {
+      "tagline": "Global shopping and forwarding.",
+      "description": "Shopping, forwarding and sourcing services worldwide.",
+      "guides": "Getting started",
+      "registration": "Registration guide",
+      "fees": "Services and fees",
+      "moreGuides": "More tutorials",
+      "service": "Customer service",
+      "payment": "Payments and top-ups",
+      "storage": "Storage period",
+      "inspection": "Inspection rules",
+      "tracking": "Track a shipment",
+      "membership": "Member benefits",
+      "welcome": "¥1,000 welcome voucher",
+      "freeServices": "Free services",
+      "moreBenefits": "More benefits",
+      "about": "About us",
+      "contact": "Contact us",
+      "onlineSupport": "Online support",
+      "terms": "Terms of service",
+      "privacy": "Privacy policy",
+      "disclaimer": "Legal notice",
+      "socials": "Social media",
+      "legal": "We help customers worldwide shop from Taobao, 1688 and Weidian, from books and local specialties to cosmetics. We accept PayPal, Alipay and more.",
+      "copyright": "© 2020–2026 WEMIMI. All rights reserved."
+    }
   }
 }

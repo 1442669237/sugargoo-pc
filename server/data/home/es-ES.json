@@ -319,5 +319,43 @@
       "title": "Añade algo nuevo a tu día a día.",
       "id": "stories-3"
     }
+  ],
+  "recommendedRoutes": [
+    {
+      "id": "us",
+      "country": "Estados Unidos",
+      "name": "US$18–10000",
+      "firstWeightUsd": 12.98,
+      "additionalWeightUsd": 7.21,
+      "days": "7–13",
+      "billing": "actual"
+    },
+    {
+      "id": "gb",
+      "country": "Reino Unido",
+      "name": "Tramos de peso – volumétrico",
+      "firstWeightUsd": 4.76,
+      "additionalWeightUsd": 4.76,
+      "days": "7–13",
+      "billing": "volume"
+    },
+    {
+      "id": "ca",
+      "country": "Canadá",
+      "name": "Ruta CA – volumétrico",
+      "firstWeightUsd": 7.93,
+      "additionalWeightUsd": 7.93,
+      "days": "8–16",
+      "billing": "volume"
+    },
+    {
+      "id": "fr",
+      "country": "Francia",
+      "name": "Ruta FR6 – volumétrico",
+      "firstWeightUsd": 6.2,
+      "additionalWeightUsd": 6.2,
+      "days": "7–11",
+      "billing": "volume"
+    }
   ]
 }

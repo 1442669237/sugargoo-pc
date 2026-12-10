@@ -20,7 +20,7 @@
     "shipping": "Envíos",
     "guide": "Guía de compras",
     "help": "Centro de ayuda",
-    "homeLabel": "Inicio de SUGARGOO",
+    "homeLabel": "Inicio de Wemimi",
     "mainLabel": "Navegación principal",
     "cart": "Carrito",
     "login": "Iniciar sesión",
@@ -33,7 +33,7 @@
     "loadFailed": "No se pudo cargar el inicio: {error}. Comprueba que la API local esté en funcionamiento."
   },
   "cart": {
-    "empty": "Tu carrito está vacío. Descubre primero algo que te encante."
+    "empty": "Tu cesta está vacía."
   },
   "hero": {
     "title": "Encuentra tus favoritos en China,",
@@ -127,7 +127,8 @@
     "GB": "Reino Unido",
     "CA": "Canadá",
     "AU": "Australia",
-    "JP": "Japón"
+    "JP": "Japón",
+    "FR": "Francia"
   },
   "goodsTypes": {
     "clothing": "Ropa",
@@ -179,5 +180,116 @@
     "timeout": "La solicitud ha caducado. Inténtalo de nuevo",
     "requestFailed": "La solicitud ha fallado. Inténtalo de nuevo",
     "network": "Error de conexión. Comprueba tu red"
+  },
+  "wemimi": {
+    "about": "Sobre nosotros",
+    "forwarding": "Reenvío",
+    "procurement": "Compras a medida",
+    "announcement": "¡Recibe 1.000 puntos al registrarte y ahorra hasta $10 en envíos internacionales!",
+    "unavailable": "Este servicio aún no está disponible.",
+    "header": {
+      "utility": "Accesos rápidos",
+      "login": "Entrar / Registrarse"
+    },
+    "search": {
+      "product": "Productos",
+      "linkPlaceholder": "Introduce un enlace de producto",
+      "placeholder": "Introduce un enlace o palabra clave",
+      "unavailable": "Enlace recibido: {query}. La búsqueda por enlace aún no está disponible.",
+      "loading": "Buscando productos…",
+      "catalog": "Resultados del catálogo local",
+      "empty": "No se encontraron productos."
+    },
+    "hero": {
+      "title": "Encuéntralo en China",
+      "accent": "Recíbelo en casa",
+      "description": "Compras, reenvío y entrega internacional en un solo lugar"
+    },
+    "shortcuts": {
+      "guide": "Primeros pasos",
+      "guideDescription": "Descubre cómo comprar",
+      "discord": "Únete a Discord",
+      "discordDescription": "Consulta las novedades",
+      "welcome": "Oferta de bienvenida",
+      "estimate": "Estimar envío",
+      "estimateDescription": "Consulta el coste de envío"
+    },
+    "process": {
+      "title": "Compra con Wemimi",
+      "description": "Recibe tus compras en cuatro pasos",
+      "order": {
+        "title": "Haz un pedido",
+        "description": "Pega un enlace y compramos por ti"
+      },
+      "warehouse": {
+        "title": "Recepción en almacén",
+        "description": "Recibimos y escaneamos tus artículos"
+      },
+      "shipping": {
+        "title": "Elige el envío internacional",
+        "description": "Escoge una ruta con seguimiento"
+      },
+      "delivery": {
+        "title": "Recibe tu paquete",
+        "description": "Disfruta tus compras en casa"
+      }
+    },
+    "routes": {
+      "title": "Rutas recomendadas",
+      "description": "Compara las opciones de envío a destinos populares",
+      "firstWeight": "Primeros 500 g",
+      "additionalWeight": "Cada 500 g adicionales",
+      "transit": "Entrega estimada",
+      "billing": "Método de facturación",
+      "days": "{days} días",
+      "actual": "Peso real",
+      "volume": "Peso volumétrico",
+      "previous": "Ruta anterior",
+      "next": "Siguiente ruta",
+      "empty": "No hay rutas recomendadas disponibles"
+    },
+    "transfer": {
+      "title": "Empieza a comprar en todo el mundo",
+      "description": "Crea un pedido de reenvío para disfrutar de un envío internacional cómodo y económico.",
+      "create": "Crear pedido de reenvío",
+      "safety": {
+        "title": "Seguro y fiable",
+        "description": "Sigue tu paquete en todo momento"
+      },
+      "speed": {
+        "title": "Envíos sencillos",
+        "description": "Elige entre varias rutas"
+      },
+      "care": {
+        "title": "Atención al cliente",
+        "description": "Asistencia 24/7"
+      }
+    },
+    "footer": {
+      "tagline": "Compras y reenvío internacionales.",
+      "description": "Servicios de compra, reenvío y abastecimiento en todo el mundo.",
+      "guides": "Primeros pasos",
+      "registration": "Guía de registro",
+      "fees": "Servicios y tarifas",
+      "moreGuides": "Más tutoriales",
+      "service": "Atención al cliente",
+      "payment": "Pagos y recargas",
+      "storage": "Periodo de almacenamiento",
+      "inspection": "Normas de inspección",
+      "tracking": "Seguimiento de envíos",
+      "membership": "Ventajas para miembros",
+      "welcome": "Cupón de bienvenida de ¥1.000",
+      "freeServices": "Servicios gratuitos",
+      "moreBenefits": "Más ventajas",
+      "about": "Sobre nosotros",
+      "contact": "Contáctanos",
+      "onlineSupport": "Asistencia en línea",
+      "terms": "Condiciones del servicio",
+      "privacy": "Política de privacidad",
+      "disclaimer": "Aviso legal",
+      "socials": "Redes sociales",
+      "legal": "Ayudamos a clientes de todo el mundo a comprar en Taobao, 1688 y Weidian, desde libros y productos locales hasta cosméticos. Aceptamos PayPal, Alipay y otros medios de pago.",
+      "copyright": "© 2020–2026 WEMIMI. Todos los derechos reservados."
+    }
   }
 }

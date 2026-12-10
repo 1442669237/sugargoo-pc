@@ -1,0 +1,21 @@
+<svg viewBox="0 0 42.5444 32.5339" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="42.544434" height="32.533936" fill="none">
+	<defs>
+		<filter id="pixso_custom_mask_type_outline">
+			<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0 " />
+		</filter>
+	</defs>
+	<mask id="mask_2" width="42.544315" height="32.533890" x="0.000000" y="0.000000" maskUnits="userSpaceOnUse">
+		<g filter="url(#pixso_custom_mask_type_outline)">
+			<g id="rounded">
+				<rect id="矩形 14" width="42.544315" height="32.533890" x="0.000000" y="0.000000" rx="8.759124" fill="rgb(255,255,255)" />
+			</g>
+		</g>
+	</mask>
+	<rect id="加拿大国旗" width="42.544315" height="32.533890" x="0.000000" y="0.000000" />
+	<g id="clip path group" mask="url(#mask_2)">
+		<g id="组合 6">
+			<rect id="矩形 13" width="42.544315" height="32.533890" x="0.000000" y="0.000000" fill="rgb(255,255,255)" />
+			<path id="矢量 33" d="M0 0L10.0104 0L10.0104 32.5339L0 32.5339L0 0ZM32.5339 0L42.5443 0L42.5443 32.5339L32.5339 32.5339L32.5339 0ZM21.2722 5.00521L23.7748 11.2617L26.2774 10.0104L25.0261 15.0156L30.0313 13.7643L28.78 16.2669L30.0313 18.7696L23.7748 23.7748L23.7748 26.2774L21.8978 26.2774L21.8978 22.5235L20.6465 22.5235L20.6465 26.2774L18.7696 26.2774L18.7696 23.7748L12.513 18.7696L13.7643 16.2669L12.513 13.7643L17.5182 15.0156L16.2669 10.0104L18.7696 11.2617L21.2722 5.00521Z" fill="rgb(255,16,29)" fill-rule="evenodd" />
+		</g>
+	</g>
+</svg>

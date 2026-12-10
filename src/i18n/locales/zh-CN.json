@@ -20,7 +20,7 @@
     "shipping": "国际运费",
     "guide": "代购指南",
     "help": "帮助中心",
-    "homeLabel": "SUGARGOO 首页",
+    "homeLabel": "Wemimi 首页",
     "mainLabel": "主导航",
     "cart": "购物车",
     "login": "登录",
@@ -33,7 +33,7 @@
     "loadFailed": "首页数据加载失败：{error}。请确认本地 API 服务已启动。"
   },
   "cart": {
-    "empty": "购物车还是空的，先发现一些心动好物吧。"
+    "empty": "购物车还是空的。"
   },
   "hero": {
     "title": "心动的中国好物，",
@@ -127,7 +127,8 @@
     "GB": "英国",
     "CA": "加拿大",
     "AU": "澳大利亚",
-    "JP": "日本"
+    "JP": "日本",
+    "FR": "法国"
   },
   "goodsTypes": {
     "clothing": "普通服饰",
@@ -179,5 +180,116 @@
     "timeout": "请求超时，请稍后重试",
     "requestFailed": "请求失败，请稍后重试",
     "network": "网络连接失败，请检查网络"
+  },
+  "wemimi": {
+    "about": "关于我们",
+    "forwarding": "转运服务",
+    "procurement": "定制采购",
+    "announcement": "公告：新用户注册即送1000积分，国际运费最高立减$10!",
+    "unavailable": "该服务目前尚未接入。",
+    "header": {
+      "utility": "常用链接",
+      "login": "登录 / 注册"
+    },
+    "search": {
+      "product": "商品",
+      "linkPlaceholder": "请输入商品链接",
+      "placeholder": "请输入商品链接或关键词",
+      "unavailable": "已收到商品链接：{query}。商品链接解析尚未接入。",
+      "loading": "正在搜索商品…",
+      "catalog": "本地商品目录中的搜索结果",
+      "empty": "未找到匹配的商品。"
+    },
+    "hero": {
+      "title": "全球好物",
+      "accent": "轻松到家",
+      "description": "一站式代购 · 转运 · 全球配送服务"
+    },
+    "shortcuts": {
+      "guide": "新手指南",
+      "guideDescription": "快速了解代购流程",
+      "discord": "加入Discord",
+      "discordDescription": "获取最新资讯",
+      "welcome": "新人注册礼包",
+      "estimate": "运费预估",
+      "estimateDescription": "快速查询运费价格"
+    },
+    "process": {
+      "title": "一站式代购服务",
+      "description": "简单几步，全球好物轻松到手",
+      "order": {
+        "title": "提交代购订单",
+        "description": "快速输入链接，帮你购买商品"
+      },
+      "warehouse": {
+        "title": "签收验收入库",
+        "description": "商品集货后扫码入库"
+      },
+      "shipping": {
+        "title": "选择国际配送",
+        "description": "多种渠道直邮追踪"
+      },
+      "delivery": {
+        "title": "收货完成",
+        "description": "坐等好物到家"
+      }
+    },
+    "routes": {
+      "title": "推荐线路",
+      "description": "覆盖全球主流国家，多种邮路满足不同需求",
+      "firstWeight": "首重（500g）",
+      "additionalWeight": "续重（500g）",
+      "transit": "预计时效",
+      "billing": "计费方式",
+      "days": "{days}天",
+      "actual": "按实际重量",
+      "volume": "计体重",
+      "previous": "上一条线路",
+      "next": "下一条线路",
+      "empty": "暂无推荐线路"
+    },
+    "transfer": {
+      "title": "开始你的全球购物之旅",
+      "description": "立即创建转运订单，享受更便捷，更实惠的国际物流服务",
+      "create": "创建我的转运单",
+      "safety": {
+        "title": "安全可靠",
+        "description": "全程包裹跟踪"
+      },
+      "speed": {
+        "title": "高效教程",
+        "description": "多种线路便捷配送"
+      },
+      "care": {
+        "title": "贴心服务",
+        "description": "7×24小时客服支持"
+      }
+    },
+    "footer": {
+      "tagline": "全球代购，转运服务。",
+      "description": "为您提供代购、转运、全球采购等服务。",
+      "guides": "新手教程",
+      "registration": "会员注册指南",
+      "fees": "服务与收费说明",
+      "moreGuides": "更多新手教程",
+      "service": "客户服务",
+      "payment": "支付与充值",
+      "storage": "商品保管期",
+      "inspection": "验货规则",
+      "tracking": "物流查询",
+      "membership": "会员权益",
+      "welcome": "1000元新人注册礼券",
+      "freeServices": "免费服务",
+      "moreBenefits": "更多福利说明",
+      "about": "关于我们",
+      "contact": "联系我们",
+      "onlineSupport": "在线服务",
+      "terms": "用户协议",
+      "privacy": "隐私政策",
+      "disclaimer": "法律声明",
+      "socials": "社交媒体",
+      "legal": "专门为全球用户提供淘宝、1688、微店等中国购物网站产品，提供书籍、特产、化妆品等各类产品的代购服务，支持PayPal、支付宝等支付方式",
+      "copyright": "版权所有©2020-2026 WEMIMI"
+    }
   }
 }
